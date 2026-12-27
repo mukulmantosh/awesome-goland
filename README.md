@@ -313,6 +313,7 @@ Discover quick and powerful ways to boost your productivity in GoLand. Here is t
 
 - **[“GoLand Can Do That?” Ten Secret Superpowers You Might Not Know](https://blog.jetbrains.com/go/2025/09/08/goland-can-do-that-ten-secret-superpowers-you-might-not-know/)**
 - **[Code like a PIRATE with Junie and GoLand](https://blog.jetbrains.com/go/2026/04/02/code-like-a-pirate-with-junie-and-goland/)**
+- **[Pair With Me: Live pair programming between GoLand, VS Code, and Cursor](https://pairwithme.dev/)**
 
 
 ### AI-Assisted Go Development
